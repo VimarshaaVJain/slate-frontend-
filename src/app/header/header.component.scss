@@ -1,0 +1,67 @@
+@use '@angular/material' as mat;
+
+.header-container{
+    margin: 2%;
+    display: flex;
+    justify-content: start;
+    gap: 2%;
+}
+
+.search-field{
+    width: 92%;
+     display: flex;
+    justify-content: start;
+    gap: 5px;
+}
+
+.drw-icn{
+    color: #a6a6a647;
+    font-size: 46px;
+    margin-top: 5px;
+}
+
+.mat-icon{
+    height: 40px !important;
+    width: 40px !important;
+}
+
+.vertical-cls{
+    color: white;
+    position: absolute;
+    height: 37px;
+    top: 17%;
+    right: 26%;
+}
+
+.fab-btn{
+   display: flex;
+    justify-self: start;
+    width: 4%;
+    height: 56px;
+    border-radius: 8px;
+    background-color: #4f526b;
+
+    
+}
+
+.menu-btn{
+    display: flex;
+    justify-self: start;
+    border-radius: 8px;
+    background-color: #a6a6a6; 
+}
+
+// :host .icn-btn {
+//   @include mat.fab-overrides((
+//     container-color: #ff9800,
+//     container-elevation-shadow: 0 4px 10px rgba(0,0,0,0.35),
+//   ));
+// }
+
+// :host{
+//     .icn-btn, 
+//     ::ngdeep .icn-btn{
+//         background-color: orange;
+//     }
+// }
+

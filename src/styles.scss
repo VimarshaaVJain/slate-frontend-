@@ -1,1 +1,107 @@
-/* You can add global styles to this file, and also import other style files */
+@use '@angular/material' as mat;
+
+$my-theme: mat.define-theme((
+  color: (
+    theme-type: light,
+    primary: mat.$azure-palette,
+  ),
+  typography: (
+    brand-family: 'Roboto',
+    bold-weight: 700,
+  ),
+  density: (
+    scale: -4,
+  )
+));
+
+body{
+  background-color:#4f526b ;
+}
+
+/* Apply form-field overrides INSIDE a theme mixin */
+:root{
+@include mat.form-field-overrides((
+    /* THIS is where your overrides go */
+    filled-label-display: none,
+    container-height: 24px,
+outlined-outline-color: #a6a6a647,
+outlined-hover-outline-color:  #b4b4b4,
+hover-state-layer-opacity: 0.50,
+focus-state-layer-opacity: 0.8,
+outlined-focus-outline-color:white,
+outlined-outline-width:2px,
+outlined-input-text-color:#b4b4b4,
+outlined-input-text-placeholder-color: #b4b4b4
+  ) 
+);
+
+ @include mat.divider-overrides((
+    width: 2px,
+  ));
+
+   @include mat.button-overrides((
+     outlined-outline-color: rgba(166, 166, 166, 0.28), 
+     outlined-state-layer-color:rgba(166, 166, 166, 0.28)
+ ));
+
+  @include mat.menu-overrides((
+    container-shape: 12px,
+    divider-color: red,
+    container-color: #545454,
+    item-hover-state-layer-color:#b4b4b4,
+    divider-bottom-spacing:2px
+  ));
+
+    @include mat.menu-overrides((
+    item-label-text-color: #b4b4b4,
+    item-hover-state-layer-color: #4f526b,
+   item-focus-state-layer-color: #4f526b
+  ));
+
+   @include mat.dialog-overrides((
+    container-color: #4f526b,
+  ));
+}
+
+
+ 
+
+
+// .my-custom-menu {
+//   --mat-menu-container-min-width: 350px;
+//   --mat-menu-container-max-height: 400px;
+// }
+
+// .my-custom-menu .mdc-menu-surface {
+//   min-width: 350px !important;
+//   max-height: 400px !important;
+// }
+
+/* src/styles.scss */
+
+/* 1) target the class you pass via panelClass */
+
+.my-custom-menu {
+  --mat-menu-container-min-width: 350px;
+  --mat-menu-container-max-width: 350px;
+  --mat-menu-container-max-height: 400px;
+
+  /* Direct element override */
+}
+
+.my-custom-menu.mat-mdc-menu-panel,
+.my-custom-menu.mdc-menu-surface {
+  min-width: 350px !important;
+  max-width: 350px !important;
+  max-height: 400px !important;
+}
+
+
+// .my-custom-menu .mat-mdc-menu-item {
+//   padding: 12px 16px;
+//   min-height: 40px;
+// }
+
+
+
+

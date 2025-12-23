@@ -1,0 +1,27 @@
+.container-cls{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    min-height: 80vh;
+}
+
+.add-btn{
+    width:192px;
+    height: 56px;
+    background-color: #4f526b;
+    border-color: #b4b4b4;
+    color: #b4b4b4;
+    margin-bottom: 8px;
+
+}
+
+.add-icn{
+        vertical-align: middle;
+    margin-right: 5px;
+}
+
+.txt-cls{
+    color: #b4b4b4; 
+}

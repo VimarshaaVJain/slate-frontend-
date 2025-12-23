@@ -1,0 +1,14 @@
+<div class="header-container">
+<mat-icon class="drw-icn">draw <mat-hint>logo</mat-hint></mat-icon>
+<mat-form-field class="search-field">
+  <mat-icon matPrefix style="color: #a6a6a647;padding-top: 16px;">search</mat-icon>
+  <mat-divider matPrefix class="vertical-cls" inset vertical></mat-divider>
+      <input matInput placeholder="Search for notes......">
+</mat-form-field>
+<button class="fab-btn" matButton="outlined" [matMenuTriggerFor]="menu"><mat-icon class="drw-icn">account_circle</mat-icon></button>
+<mat-menu #menu="matMenu" >
+  <button  mat-menu-item>sign in</button>
+  <button  mat-menu-item>help</button>
+</mat-menu>
+
+</div>
